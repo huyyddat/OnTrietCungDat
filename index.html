@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827"><title>Ôn tập Triết học — Trắc nghiệm 50 câu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">T</span><span>TRIẾT HỌC<span class="brand-sub">LUYỆN TẬP TRẮC NGHIỆM</span></span></a><span class="top-note">NGÂN HÀNG CÂU HỎI PDF</span></header>
+  <main class="shell">
+    <section class="intro" id="intro">
+      <div class="eyebrow"><span class="dot"></span> PHÒNG LUYỆN THI</div>
+      <h1>Kiểm tra kiến thức<br><em>Triết học Mác – Lênin.</em></h1>
+      <p class="lead">Mỗi lượt làm bài gồm 50 câu hỏi được chọn ngẫu nhiên từ ngân hàng câu hỏi trong tài liệu PDF.</p>
+      <div class="stats"><div><strong id="bank-count">—</strong><span>CÂU HỎI TRONG FILE</span></div><div><strong>50</strong><span>CÂU / LƯỢT</span></div><div><strong>∞</strong><span>LƯỢT LUYỆN TẬP</span></div></div>
+      <button class="primary" id="start">Bắt đầu làm bài <span>↗</span></button>
+      <p class="fine">Có thể làm lại không giới hạn. 50 câu được chọn ngẫu nhiên; câu hỏi giữ thứ tự gốc và đáp án luôn theo A, B, C, D.</p>
+    </section>
+    <section id="quiz" class="hidden">
+      <div class="quiz-head"><div><div class="eyebrow">BÀI KIỂM TRA ĐANG DIỄN RA</div><h2>Đề luyện tập <span id="attempt">01</span></h2></div><button class="ghost" id="restart">Làm đề mới ↻</button></div>
+      <div class="progress-wrap"><div class="progress-meta"><span id="progress-label">Đã trả lời 0/50 câu</span><span id="progress-pct">0%</span></div><div class="progress"><span id="progress-bar"></span></div></div>
+      <div class="quiz-layout"><div id="question-list" class="question-list"></div><aside class="side"><div class="side-card"><div class="side-title">TIẾN ĐỘ BÀI LÀM</div><div class="answered-number"><b id="answered-count">0</b><span>/ 50 câu</span></div><div class="mini-grid" id="mini-grid"></div><div class="legend"><span><i class="legend-done"></i>Đã chọn</span><span><i></i>Chưa chọn</span></div><button class="submit" id="submit">Nộp bài</button><p class="side-hint">Bạn có thể để trống câu chưa chắc chắn. Câu bỏ trống sẽ không được tính điểm.</p></div></aside></div>
+    </section>
+    <section id="result" class="hidden"></section>
+    <footer>ĐỀ LUYỆN TẬP TRIẾT HỌC <span>•</span> HỌC TẬP CHỦ ĐỘNG, HIỂU BẢN CHẤT</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
